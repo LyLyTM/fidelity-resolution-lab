@@ -1,0 +1,6 @@
+[project]
+name = "fidelity-resolution-lab"
+version = "0.1.0"
+description = "Toy simulation of the Fidelity-Resolution Principle: critic fidelity x GAE lambda crossover, persistent vs random critic error in batch gradients"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
